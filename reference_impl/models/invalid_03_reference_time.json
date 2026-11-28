@@ -1,0 +1,9 @@
+{
+  "name": "Referencias y tiempo inválidos",
+  "courses": [{"id": "C1", "name": "Gramáticas"}],
+  "sections": [{"id": "C1-A", "course": "C9", "enrollment": 15}],
+  "teachers": [{"id": "SARA", "available": [], "max_weekly_minutes": 200}],
+  "rooms": [{"id": "A101", "capacity": 20}],
+  "timeslots": [{"id": "BAD", "day": "MON", "start": "13:00", "end": "12:00"}],
+  "sessions": [{"id": "S1", "section": "C1-A", "teacher": "SARA", "room": "A101", "timeslot": "UNKNOWN"}]
+}

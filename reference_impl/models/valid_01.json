@@ -1,0 +1,15 @@
+{
+  "name": "Ingeniería 2026-1",
+  "courses": [{"id": "TC-01", "name": "Teoría de la Computación", "credits": 3}],
+  "sections": [{"id": "TC-01-A", "course": "TC-01", "enrollment": 28}],
+  "teachers": [{"id": "ANA", "available": ["MON-08", "WED-08"], "max_weekly_minutes": 240}],
+  "rooms": [{"id": "B201", "capacity": 35, "building": "B"}],
+  "timeslots": [
+    {"id": "MON-08", "day": "MON", "start": "08:00", "end": "10:00"},
+    {"id": "WED-08", "day": "WED", "start": "08:00", "end": "10:00"}
+  ],
+  "sessions": [
+    {"id": "TC-MON", "section": "TC-01-A", "teacher": "ANA", "room": "B201", "timeslot": "MON-08"},
+    {"id": "TC-WED", "section": "TC-01-A", "teacher": "ANA", "room": "B201", "timeslot": "WED-08"}
+  ]
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "root": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626261",
+    "name": "Invalido_01_Solapamiento",
+    "concept": "Schedule",
+    "errors": 6,
+    "warnings": 0,
+    "messages": [
+      {
+        "severity": "error",
+        "message": "Error: Seccion ocupada en esta franja ",
+        "count": 2,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+        "nodes": [
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626269"
+        ]
+      },
+      {
+        "severity": "error",
+        "message": "Error: Docente ocupado en esta franja",
+        "count": 2,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+        "nodes": [
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626269"
+        ]
+      },
+      {
+        "severity": "error",
+        "message": "Error: Salon ocupado en esta franja",
+        "count": 2,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+        "nodes": [
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626268",
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626269"
+        ]
+      }
+    ]
+  },
+  {
+    "root": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626272",
+    "name": "Invalido_02_Capacidad_Disponibilidad",
+    "concept": "Schedule",
+    "errors": 4,
+    "warnings": 0,
+    "messages": [
+      {
+        "severity": "error",
+        "message": "Error: El docente no esta disponible durante toda la sesion",
+        "count": 2,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626279",
+        "nodes": [
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626279",
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626280"
+        ]
+      },
+      {
+        "severity": "error",
+        "message": "Error: El salon no tiene capacidad para la seccion",
+        "count": 2,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626279",
+        "nodes": [
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626279",
+          "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626280"
+        ]
+      }
+    ]
+  },
+  {
+    "root": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626283",
+    "name": "Invalido_03_CargaDocente",
+    "concept": "Schedule",
+    "errors": 1,
+    "warnings": 0,
+    "messages": [
+      {
+        "severity": "error",
+        "message": "Error: El docente supera su carga maxima semanal",
+        "count": 1,
+        "node": "r:f477505f-5c05-4267-b07e-2103451e5214(schedreason.examples.invalid)/4444654795670626286"
+      }
+    ]
+  }
+]

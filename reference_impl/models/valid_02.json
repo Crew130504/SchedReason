@@ -1,0 +1,9 @@
+{
+  "name": "Horario de prueba 2",
+  "courses": [{"id": "MAT-01", "name": "Matemáticas Discretas", "credits": 3}, {"id": "AUT-01", "name": "Autómatas", "credits": 3}],
+  "sections": [{"id": "MAT-A", "course": "MAT-01", "enrollment": 30}, {"id": "AUT-A", "course": "AUT-01", "enrollment": 24}],
+  "teachers": [{"id": "LUIS", "available": ["TUE-10"], "max_weekly_minutes": 180}, {"id": "SARA", "available": ["TUE-12"], "max_weekly_minutes": 180}],
+  "rooms": [{"id": "A101", "capacity": 32}, {"id": "A102", "capacity": 28}],
+  "timeslots": [{"id": "TUE-10", "day": "TUE", "start": "10:00", "end": "12:00"}, {"id": "TUE-12", "day": "TUE", "start": "12:00", "end": "14:00"}],
+  "sessions": [{"id": "MAT-TUE", "section": "MAT-A", "teacher": "LUIS", "room": "A101", "timeslot": "TUE-10"}, {"id": "AUT-TUE", "section": "AUT-A", "teacher": "SARA", "room": "A102", "timeslot": "TUE-12"}]
+}

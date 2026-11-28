@@ -1,0 +1,893 @@
+[
+  {
+    "qualifiedName": "schedreason.structure.Availability",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995:schedreason.structure.Availability",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110995",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "day",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995/3620725435736111069",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111069"
+      },
+      {
+        "name": "start",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995/3620725435736111070",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111070"
+      },
+      {
+        "name": "end",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995/3620725435736111071",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111071"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "teacher",
+        "targetConcept": "schedreason.structure.Teacher",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995/3620725435736185146",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185146"
+      },
+      {
+        "name": "timeSlot",
+        "targetConcept": "schedreason.structure.TimeSlot",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110995/3620725435736185147",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185147"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Building",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110991:schedreason.structure.Building",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110991",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "code",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110991/3620725435736111061",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111061"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Conflict",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111003:schedreason.structure.Conflict",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111003",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "severity",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111003/3620725435736111081",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111081"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "firstSession",
+        "targetConcept": "schedreason.structure.Session",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111003/3620725435736185152",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185152"
+      },
+      {
+        "name": "secondSession",
+        "targetConcept": "schedreason.structure.Session",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111003/3620725435736185151",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185151"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Constraint",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111001:schedreason.structure.Constraint",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111001",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "kind",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111001/3620725435736111078",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111078"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Course",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110983:schedreason.structure.Course",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110983",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "code",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110983/3620725435736111042",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111042"
+      },
+      {
+        "name": "credits",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110983/3620725435736111044",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111044"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Enrollment",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110999:schedreason.structure.Enrollment",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110999",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "students",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110999/3620725435736111076",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111076"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "section",
+        "targetConcept": "schedreason.structure.Section",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110999/3620725435736185149",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185149"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Room",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110989:schedreason.structure.Room",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110989",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "capacity",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110989/3620725435736111059",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111059"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "building",
+        "targetConcept": "schedreason.structure.Building",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110989/4444654795667835854",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835854"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Schedule",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921:schedreason.structure.Schedule",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110921",
+    "isAbstract": false,
+    "isRootable": true,
+    "properties": [
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "courses",
+        "targetConcept": "schedreason.structure.Course",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185120",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185120"
+      },
+      {
+        "name": "sections",
+        "targetConcept": "schedreason.structure.Section",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185123",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185123"
+      },
+      {
+        "name": "teachers",
+        "targetConcept": "schedreason.structure.Teacher",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185124",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185124"
+      },
+      {
+        "name": "rooms",
+        "targetConcept": "schedreason.structure.Room",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185125",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185125"
+      },
+      {
+        "name": "timeSlots",
+        "targetConcept": "schedreason.structure.TimeSlot",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185126",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185126"
+      },
+      {
+        "name": "sessions",
+        "targetConcept": "schedreason.structure.Session",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185127",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185127"
+      },
+      {
+        "name": "constraints",
+        "targetConcept": "schedreason.structure.Constraint",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185128",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185128"
+      },
+      {
+        "name": "conflicts",
+        "targetConcept": "schedreason.structure.Conflict",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185129",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185129"
+      },
+      {
+        "name": "reports",
+        "targetConcept": "schedreason.structure.ValidationReport",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/3620725435736185130",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185130"
+      },
+      {
+        "name": "semester",
+        "targetConcept": "schedreason.structure.Semester",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/4444654795667835824",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835824"
+      },
+      {
+        "name": "building",
+        "targetConcept": "schedreason.structure.Building",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/4444654795667835827",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835827"
+      },
+      {
+        "name": "availabilities",
+        "targetConcept": "schedreason.structure.Availability",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/4444654795667835831",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835831"
+      },
+      {
+        "name": "enrollments",
+        "targetConcept": "schedreason.structure.Enrollment",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/4444654795667835841",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835841"
+      },
+      {
+        "name": "workloads",
+        "targetConcept": "schedreason.structure.WorkloadSummary",
+        "cardinality": "0..n",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110921/4444654795667835845",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/4444654795667835845"
+      },
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Section",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110985:schedreason.structure.Section",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110985",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "code",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110985/3620725435736111047",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111047"
+      },
+      {
+        "name": "capacity",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110985/3620725435736111048",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111048"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "course",
+        "targetConcept": "schedreason.structure.Course",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110985/3620725435736185143",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185143"
+      },
+      {
+        "name": "teacher",
+        "targetConcept": "schedreason.structure.Teacher",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110985/3620725435736185144",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185144"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Semester",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110978:schedreason.structure.Semester",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110978",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "code",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110978/3620725435736111032",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111032"
+      },
+      {
+        "name": "year",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110978/3620725435736111035",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111035"
+      },
+      {
+        "name": "term",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110978/3620725435736111038",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111038"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Session",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997:schedreason.structure.Session",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110997",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "duration",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997/3620725435736111074",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111074"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "section",
+        "targetConcept": "schedreason.structure.Section",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997/3620725435736185139",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185139"
+      },
+      {
+        "name": "teacher",
+        "targetConcept": "schedreason.structure.Teacher",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997/3620725435736185138",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185138"
+      },
+      {
+        "name": "room",
+        "targetConcept": "schedreason.structure.Room",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997/3620725435736185140",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185140"
+      },
+      {
+        "name": "timeSlot",
+        "targetConcept": "schedreason.structure.TimeSlot",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110997/3620725435736185141",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185141"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.Teacher",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110987:schedreason.structure.Teacher",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110987",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "maxHours",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110987/3620725435736111057",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111057"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.TimeSlot",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110993:schedreason.structure.TimeSlot",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110993",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "day",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110993/3620725435736111063",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111063"
+      },
+      {
+        "name": "start",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110993/3620725435736111064",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111064"
+      },
+      {
+        "name": "end",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736110993/3620725435736111065",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111065"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.ValidationReport",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111007:schedreason.structure.ValidationReport",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111007",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "status",
+        "type": "string",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111007/3620725435736111085",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111085"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "schedule",
+        "targetConcept": "schedreason.structure.Schedule",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111007/3620725435736185156",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185156"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  },
+  {
+    "qualifiedName": "schedreason.structure.WorkloadSummary",
+    "conceptReference": "c:e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111005:schedreason.structure.WorkloadSummary",
+    "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111005",
+    "isAbstract": false,
+    "isRootable": false,
+    "properties": [
+      {
+        "name": "totalHours",
+        "type": "integer",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111005/3620725435736111083",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111083"
+      },
+      {
+        "name": "shortDescription",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1156234966388",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1156234966388"
+      },
+      {
+        "name": "virtualPackage",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/1193676396447",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1193676396447"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1169194664001"
+      }
+    ],
+    "references": [
+      {
+        "name": "teacher",
+        "targetConcept": "schedreason.structure.Teacher",
+        "cardinality": "0..1",
+        "featureId": "e341292b-5990-4e1a-9628-2db644f1f675/3620725435736111005/3620725435736185154",
+        "sourceNode": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736185154"
+      }
+    ],
+    "children": [
+      {
+        "name": "smodelAttribute",
+        "targetConcept": "jetbrains.mps.lang.core.structure.Attribute",
+        "cardinality": "0..n",
+        "featureId": "ceab5195-25ea-4f22-9b92-103b95ca8c0c/1133920641626/5169995583184591170",
+        "sourceNode": "r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/5169995583184591170"
+      }
+    ]
+  }
+]

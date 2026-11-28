@@ -1,0 +1,9 @@
+{
+  "name": "Capacidad y disponibilidad inválidas",
+  "courses": [{"id": "C1", "name": "Lógica"}],
+  "sections": [{"id": "C1-A", "course": "C1", "enrollment": 45}],
+  "teachers": [{"id": "LUIS", "available": ["WED-10"], "max_weekly_minutes": 120}],
+  "rooms": [{"id": "A101", "capacity": 30}],
+  "timeslots": [{"id": "MON-08", "day": "MON", "start": "08:00", "end": "10:00"}],
+  "sessions": [{"id": "S1", "section": "C1-A", "teacher": "LUIS", "room": "A101", "timeslot": "MON-08"}]
+}

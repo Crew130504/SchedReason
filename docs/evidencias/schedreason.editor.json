@@ -1,0 +1,107 @@
+[
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/3620725435736111087",
+    "name": "Schedule_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/3620725435736111097",
+    "name": "Course_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/3620725435736111111",
+    "name": "Section_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/3620725435736111126",
+    "name": "Session_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/3620725435736111137",
+    "name": "ValidationReport_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853610",
+    "name": "Availability_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853653",
+    "name": "Building_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853670",
+    "name": "Conflict_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853701",
+    "name": "Constraint_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853763",
+    "name": "Enrollment_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853788",
+    "name": "Room_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853849",
+    "name": "Semester_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853925",
+    "name": "Teacher_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853943",
+    "name": "TimeSlot_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:b5c8b3ef-77f6-4f62-bfff-064d7f1af4a4(schedreason.editor)/4444654795667853998",
+    "name": "WorkloadSummary_Editor",
+    "concept": "ConceptEditorDeclaration",
+    "errors": 0,
+    "warnings": 0
+  }
+]

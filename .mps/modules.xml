@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MPSProject">
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/schedreason.sandbox/schedreason.sandbox.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/schedreason.tests/schedreason.tests.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/schedreason/schedreason.mpl" folder="" />
+    </projectModules>
+  </component>
+</project>

@@ -1,0 +1,23 @@
+[
+  {
+    "root": "r:a44e91be-4ae1-4b5d-88ab-911cce9bb57d(schedreason.examples.valid)/4444654795670626227",
+    "name": "Valido_01_Adyacentes",
+    "concept": "Schedule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:a44e91be-4ae1-4b5d-88ab-911cce9bb57d(schedreason.examples.valid)/4444654795670626238",
+    "name": "Valido_02_DiasDistintos",
+    "concept": "Schedule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:a44e91be-4ae1-4b5d-88ab-911cce9bb57d(schedreason.examples.valid)/4444654795670626250",
+    "name": "Valido_03_UnaSesion",
+    "concept": "Schedule",
+    "errors": 0,
+    "warnings": 0
+  }
+]

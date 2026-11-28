@@ -1,0 +1,9 @@
+{
+  "name": "Conflicto docente y aula",
+  "courses": [{"id": "C1", "name": "Compiladores"}, {"id": "C2", "name": "Redes"}],
+  "sections": [{"id": "C1-A", "course": "C1", "enrollment": 20}, {"id": "C2-A", "course": "C2", "enrollment": 20}],
+  "teachers": [{"id": "ANA", "available": ["MON-08"], "max_weekly_minutes": 300}],
+  "rooms": [{"id": "B201", "capacity": 30}],
+  "timeslots": [{"id": "MON-08", "day": "MON", "start": "08:00", "end": "10:00"}],
+  "sessions": [{"id": "S1", "section": "C1-A", "teacher": "ANA", "room": "B201", "timeslot": "MON-08"}, {"id": "S2", "section": "C2-A", "teacher": "ANA", "room": "B201", "timeslot": "MON-08"}]
+}

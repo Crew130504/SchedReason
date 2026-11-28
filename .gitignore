@@ -1,0 +1,18 @@
+# Artefactos generados por JetBrains MPS
+**/source_gen/
+**/source_gen.caches/
+**/classes_gen/
+**/test_gen/
+**/test_gen.caches/
+**/classes/
+**/*.iws
+**/workspace.xml
+
+# Informes generados por el razonador
+reference_impl/out/
+__pycache__/
+
+# Preferencias locales
+.mps/tasks.xml
+*.log
+*.tmp

@@ -1,0 +1,44 @@
+[
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795668519545",
+    "name": "checkSessionCapacity",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795668559856",
+    "name": "checkSessionRequiredReferences",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795668579981",
+    "name": "checkSessionConflicts",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795668738694",
+    "name": "checkTimeSlotHours",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795669074351",
+    "name": "checkTeacherWorkload",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:5625dd81-f3d7-475f-9757-e367b9b647a6(schedreason.typesystem)/4444654795669151388",
+    "name": "checkTeacherAvailability",
+    "concept": "NonTypesystemRule",
+    "errors": 0,
+    "warnings": 0
+  }
+]

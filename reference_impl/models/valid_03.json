@@ -1,0 +1,9 @@
+{
+  "name": "Horario de prueba 3",
+  "courses": [{"id": "DSL-01", "name": "Lenguajes de Dominio", "credits": 2}],
+  "sections": [{"id": "DSL-A", "course": "DSL-01", "enrollment": 20}],
+  "teachers": [{"id": "MARIO", "available": ["FRI-14"], "max_weekly_minutes": 120}],
+  "rooms": [{"id": "LAB-1", "capacity": 20}],
+  "timeslots": [{"id": "FRI-14", "day": "FRI", "start": "14:00", "end": "16:00"}],
+  "sessions": [{"id": "DSL-FRI", "section": "DSL-A", "teacher": "MARIO", "room": "LAB-1", "timeslot": "FRI-14"}]
+}

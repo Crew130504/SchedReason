@@ -1,0 +1,107 @@
+[
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110921",
+    "name": "Schedule",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110978",
+    "name": "Semester",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110983",
+    "name": "Course",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110985",
+    "name": "Section",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110987",
+    "name": "Teacher",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110989",
+    "name": "Room",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110991",
+    "name": "Building",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110993",
+    "name": "TimeSlot",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110995",
+    "name": "Availability",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110997",
+    "name": "Session",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736110999",
+    "name": "Enrollment",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111001",
+    "name": "Constraint",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111003",
+    "name": "Conflict",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111005",
+    "name": "WorkloadSummary",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:4f38eda2-4d5d-41c7-81f6-3db2d78a6471(schedreason.structure)/3620725435736111007",
+    "name": "ValidationReport",
+    "concept": "ConceptDeclaration",
+    "errors": 0,
+    "warnings": 0
+  }
+]

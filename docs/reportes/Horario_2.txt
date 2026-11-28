@@ -1,0 +1,9 @@
+SCHEDREASON - REPORTE SEMANAL
+Horario: Horario_2
+
+CARGA DOCENTE (horas declaradas)
+Docente	Horas	Limite
+Pedro	0	20
+
+SESIONES
+Sesion	Docente	Salon	Dia	Inicio	Fin	Horas

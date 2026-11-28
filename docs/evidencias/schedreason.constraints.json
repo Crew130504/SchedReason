@@ -1,0 +1,65 @@
+[
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667681024",
+    "name": "Session_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667781903",
+    "name": "Course_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667793426",
+    "name": "Section_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667799355",
+    "name": "Room_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667808018",
+    "name": "Teacher_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667816640",
+    "name": "Enrollment_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795667826105",
+    "name": "WorkloadSummary_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795670031279",
+    "name": "Availability_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "root": "r:960b4a5f-0e76-478d-b793-2a5ed8927373(schedreason.constraints)/4444654795670039623",
+    "name": "Conflict_Constraints",
+    "concept": "ConceptConstraints",
+    "errors": 0,
+    "warnings": 0
+  }
+]

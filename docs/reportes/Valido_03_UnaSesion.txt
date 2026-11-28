@@ -1,0 +1,10 @@
+SCHEDREASON - REPORTE SEMANAL
+Horario: Valido_03_UnaSesion
+
+CARGA DOCENTE (horas declaradas)
+Docente	Horas	Limite
+Ana	2	20
+
+SESIONES
+Sesion	Docente	Salon	Dia	Inicio	Fin	Horas
+Clase_1	Ana	A101	Lunes	08:00	10:00	2
